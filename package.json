@@ -1,0 +1,14 @@
+{
+  "name": "satipo-vive-la-selva",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "build": "node --check server.mjs && node --check server/assistant.mjs",
+    "test": "node --test tests/assistant-recovery.test.mjs tests/multilingual-guide.test.mjs"
+  }
+}
